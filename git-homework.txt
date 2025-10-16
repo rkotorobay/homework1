@@ -24,3 +24,11 @@ Question 2: What’s the difference between ‘git add <file>’, ‘git add .�
 staging area.
 
 'git add -A' will add all files that were changed to the staging area.
+
+Question 3: What does git push do? What does git pull do?
+
+'git push' will send the committed file and modifiy the branch you are in. This is used
+for when you are ahead of the branch you are working in.
+
+'git pull' will give you the files that are on the branch you are working in. This is used
+for when you are behind the branch you are working in.
