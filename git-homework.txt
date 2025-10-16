@@ -1,0 +1,17 @@
+Roman Kotorobay
+ADC Homework 1: Git
+
+Question 1: What is the difference between Git and GitHub?
+
+Git is a tool that is availible locally on your machine. It is used for version control 
+of coding projects and can help revert a project back to earlier versions easier through
+the use of branches. You can add and commit changes to branches, as well as merge branches
+together.
+
+GitHub is an online tool that stores repositories. Using GitHub you can collaborate with 
+a team to develop a project together. GitHib makes collaborating easier because with
+simple commands you can "push" and "pull" the repository and team members will have the
+most updated project quickly. It also keeps track of who made what changes. Additionally,
+through the use of branches, teams within an organization can work on specific features
+or on experimental features and if something happens to break the project it won't
+affect the main branch.
