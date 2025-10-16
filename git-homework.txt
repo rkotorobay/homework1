@@ -15,3 +15,12 @@ most updated project quickly. It also keeps track of who made what changes. Addi
 through the use of branches, teams within an organization can work on specific features
 or on experimental features and if something happens to break the project it won't
 affect the main branch.
+
+Question 2: What’s the difference between ‘git add <file>’, ‘git add .’, and ‘git add -A’?
+
+'git add <file>' will add just the file specified to the staging area.
+
+'git add .' will add all files that were modified inside the current directory to the 
+staging area.
+
+'git add -A' will add all files that were changed to the staging area.
