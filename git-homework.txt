@@ -32,3 +32,11 @@ for when you are ahead of the branch you are working in.
 
 'git pull' will give you the files that are on the branch you are working in. This is used
 for when you are behind the branch you are working in.
+
+Question 4: What’s the difference between fetch and pull?
+
+After looking for answers online, the way I understand it is 'git fetch' will update only
+the local repository (things in .git/) and not the working tree (your code). This is good 
+for reviewing changes before merging. 
+
+'git pull' will update the local repository as well as your working tree.
